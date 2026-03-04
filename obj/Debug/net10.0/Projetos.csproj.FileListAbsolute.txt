@@ -1,0 +1,14 @@
+C:\Projetos\cardapio\obj\Debug\net10.0\Projetos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\cardapio\obj\Debug\net10.0\Projetos.AssemblyInfoInputs.cache
+C:\Projetos\cardapio\obj\Debug\net10.0\Projetos.AssemblyInfo.cs
+C:\Projetos\cardapio\obj\Debug\net10.0\Projetos.csproj.CoreCompileInputs.cache
+C:\Projetos\cardapio\bin\Debug\net10.0\Projetos.exe
+C:\Projetos\cardapio\bin\Debug\net10.0\Projetos.deps.json
+C:\Projetos\cardapio\bin\Debug\net10.0\Projetos.runtimeconfig.json
+C:\Projetos\cardapio\bin\Debug\net10.0\Projetos.dll
+C:\Projetos\cardapio\bin\Debug\net10.0\Projetos.pdb
+C:\Projetos\cardapio\obj\Debug\net10.0\Projetos.dll
+C:\Projetos\cardapio\obj\Debug\net10.0\refint\Projetos.dll
+C:\Projetos\cardapio\obj\Debug\net10.0\Projetos.pdb
+C:\Projetos\cardapio\obj\Debug\net10.0\Projetos.genruntimeconfig.cache
+C:\Projetos\cardapio\obj\Debug\net10.0\ref\Projetos.dll
